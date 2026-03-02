@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aether Rift Arena</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Aether Rift Arena</h1>
+    <p>Fast-paced AI hero brawler • emergent team metas • nonstop combat</p>
+  </header>
+
+  <section class="controls">
+    <label>Seed <input id="seed" value="1337" /></label>
+    <label>Chaos <input id="chaos" type="range" min="0" max="1" step="0.05" value="0.35" /></label>
+    <label>Game Speed <input id="speed" type="range" min="0.5" max="2.5" step="0.1" value="1.2" /></label>
+    <button id="newGame">New Match</button>
+    <button id="pauseBtn">Pause</button>
+  </section>
+
+  <main>
+    <div class="left">
+      <canvas id="arena" width="1200" height="640"></canvas>
+      <div id="eventLog"></div>
+    </div>
+    <aside>
+      <div id="scoreboard"></div>
+      <div id="pantheon"></div>
+    </aside>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
